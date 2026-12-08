@@ -49,4 +49,12 @@ npm run build
 
 ## GitHub Pages
 
-The configured repository is `nimartamukesh20-cmd/react-interactive-dashboard`. The page URL has not been verified because the public repository has not yet been created and deployed. After creating and pushing the public repository, run `npm run deploy` and update this section with the confirmed URL.
+Live site: https://nimartamukesh20-cmd.github.io/react-interactive-dashboard/
+
+Repository: https://github.com/nimartamukesh20-cmd/react-interactive-dashboard
+
+The production build can be rebuilt and deployed with:
+
+```sh
+npm run deploy
+```
